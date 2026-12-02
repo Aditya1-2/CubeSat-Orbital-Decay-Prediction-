@@ -1,0 +1,5 @@
+# I'm not packaging this as a library yet, this file just tells pytest
+# where the source code lives so "import orbit_sim" works in the tests.
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

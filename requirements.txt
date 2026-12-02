@@ -1,0 +1,10 @@
+# Core numerics
+numpy>=2.0
+scipy>=1.13          # solve_ivp with the DOP853 integrator
+matplotlib>=3.8      # cost-vs-accuracy and energy plots
+
+# Testing
+pytest>=8.0
+
+# Notebooks (only needed to open / re-run notebooks/C1_two_body.ipynb)
+jupyter>=1.0
